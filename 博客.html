@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Izhikw - 先上酒后上刀</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: #0a0a0a;
+            color: #00ffcc;
+            overflow-x: hidden;
+        }
+
+        /* 背景网格线 */
+        .bg-grid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(0, 255, 204, 0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 255, 204, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: -1;
+        }
+
+        /* 头部 */
+        header {
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 1px solid rgba(0, 255, 204, 0.3);
+            background: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: bold;
+            text-shadow: 0 0 10px #00ffcc;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #ff6666;
+        }
+
+        /* 导航 */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            padding: 1rem;
+            border-bottom: 1px solid rgba(0, 255, 204, 0.3);
+        }
+
+        nav a {
+            color: #00ffcc;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff6666;
+            text-shadow: 0 0 5px #ff6666;
+        }
+
+        /* 主内容区 */
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .blog-post {
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid rgba(0, 255, 204, 0.3);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            transition: all 0.3s;
+        }
+
+        .blog-post:hover {
+            border-color: #ff6666;
+            box-shadow: 0 0 15px rgba(255, 102, 102, 0.3);
+        }
+
+        .post-title {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #00ffcc;
+        }
+
+        .post-meta {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 1rem;
+        }
+
+        .post-content {
+            line-height: 1.6;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            border-top: 1px solid rgba(0, 255, 204, 0.3);
+            color: #666;
+        }
+
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2rem;
+            }
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-grid"></div>
+
+    <header>
+        <div class="logo">Izhikw</div>
+        <div class="subtitle">先上酒后上刀</div>
+    </header>
+
+    <nav>
+        <a href="#home">首页</a>
+        <a href="#articles">文章</a>
+        <a href="#projects">项目</a>
+        <a href="#about">关于</a>
+    </nav>
+
+    <div class="container">
+        <div class="blog-post">
+            <h2 class="post-title">第一篇博客：科技与生活</h2>
+            <div class="post-meta">发布于 2026-02-20 | 分类：随笔</div>
+            <div class="post-content">
+                科技是冰冷的，但人是温热的。在代码与电路之间，我们寻找着属于自己的节奏。先上酒，再上刀，这不仅是一种态度，更是一种生活方式。
+            </div>
+        </div>
+
+        <div class="blog-post">
+            <h2 class="post-title">GitHub Pages 部署指南</h2>
+            <div class="post-meta">发布于 2026-02-20 | 分类：教程</div>
+            <div class="post-content">
+                用 GitHub Pages 搭建个人博客，零成本、高自由度。只需三步：创建仓库、上传代码、开启 Pages。从此，你的声音可以被全世界听到。
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Izhikw | 先上酒后上刀 | All Rights Reserved
+    </footer>
+</body>
+</html>
